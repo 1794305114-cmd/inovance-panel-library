@@ -1,0 +1,11 @@
+{
+  "name": "汇川外引面板资料库",
+  "short_name": "面板资料库",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef2f6",
+  "theme_color": "#0b2545",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
