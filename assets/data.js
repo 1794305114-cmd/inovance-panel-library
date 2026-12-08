@@ -1,6 +1,6 @@
 window.SITE_DATA = {
  "meta": {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "panelCount": 12,
   "vfdCount": 20
  },
