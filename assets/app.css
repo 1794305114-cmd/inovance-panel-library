@@ -229,3 +229,54 @@ main{max-width:1180px;margin:0 auto;padding:18px 16px 92px}
 @media(min-width:1180px){
   .grid{grid-template-columns:repeat(4,1fr)}
 }
+
+
+.official-box{margin-top:14px;padding:14px;border:1px solid #bae6fd;background:#f0f9ff;border-radius:14px}
+.official-title{font-weight:800;font-size:15px;color:#0e7490;margin-bottom:4px}
+.official-box .actions{margin-top:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.official-box .btn{justify-content:flex-start;text-align:left;font-size:12px;padding:9px 12px}
+
+
+/* ---- 安装附件 / 底座型号 ---- */
+.bracket-box{margin-top:14px;padding:14px;border:1px solid var(--line);border-left:5px solid #64748b;background:#f8fafc;border-radius:14px}
+.bracket-box.official{border-left-color:#047857;background:#f0fdf7}
+.bracket-box.series{border-left-color:#b45309;background:#fffbeb}
+.bracket-box.none{border-left-color:#64748b;background:#f8fafc}
+.bracket-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bracket-head b{font-size:15px}
+.bracket-badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:#e2e8f0;color:#334155;white-space:nowrap}
+.bracket-badge.official{background:#d1fae5;color:#047857}
+.bracket-badge.series{background:#fef3c7;color:#92400e}
+.bracket-badge.none{background:#e2e8f0;color:#475569}
+.bracket-model{font-size:19px;font-weight:800;margin:6px 0 2px;line-height:1.35}
+.bracket-code{font-size:13px;color:#0e7490;font-weight:600;margin-left:4px}
+.bracket-box p{margin:6px 0;font-size:13px;color:#475467}
+.bracket-src{font-size:12px;color:#667085}
+.bracket-box .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.bracket-box .btn{font-size:12px;padding:8px 12px}
+.mount-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.mount-stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;box-shadow:var(--shadow)}
+.mount-stats b{display:block;font-size:24px;color:var(--navy);line-height:1.2}
+.mount-stats span{font-size:12px;color:var(--muted)}
+.mount-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);-webkit-overflow-scrolling:touch}
+.mount-table{width:100%;border-collapse:collapse;min-width:1040px;font-size:13px}
+.mount-table th{background:#f1f5f9;color:#334155;text-align:left;font-size:12px;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.mount-table td{padding:11px 12px;border-bottom:1px solid #eef2f6;vertical-align:top}
+.mount-table tr:last-child td{border-bottom:0}
+.mount-table .mini{font-size:11px;color:var(--muted);margin-top:2px}
+.mount-table .src-cell{max-width:250px;color:#475467}
+.mount-table .note-cell{max-width:320px;color:#475467}
+.proof-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.proof-card{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.proof-card img{width:100%;height:auto;display:block;background:#f8fafc}
+.proof-card div{padding:12px 14px}
+.proof-card b{display:block;font-size:14px}
+.proof-card span{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+@media(max-width:640px){
+  .mount-stats{grid-template-columns:repeat(2,1fr)}
+  .proof-grid{grid-template-columns:1fr}
+  .mount-table{min-width:900px}
+  .bracket-model{font-size:17px}
+}
+
+.mount-hint{max-width:760px;margin:8px 0 8px;font-size:12px}

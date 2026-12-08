@@ -30,11 +30,11 @@ window.SITE_DATA = {
     ],
     [
      "柜门开孔",
-     "62 × 60 mm（图10-5，卡扣安装）"
+     "62 × 60 mm（卡扣）"
     ],
     [
      "安装",
-     "卡扣 / 螺钉（2×Φ3.5，螺钉孔 22×20.5，水平孔距 38.3、垂直 17.85）"
+     "卡扣 / 螺钉（2×Φ3.5，螺钉开孔 22×20.5，孔距 38.3）"
     ],
     [
      "接口",
@@ -43,6 +43,10 @@ window.SITE_DATA = {
     [
      "功能",
      "参数设置、状态监控、AI 旋钮"
+    ],
+    [
+     "安装底座/支架",
+     "无单独型号；按官方安装页直接安装"
     ]
    ],
    "vfds": [
@@ -57,14 +61,18 @@ window.SITE_DATA = {
     "note": "淘宝公开价约 ¥89；不同商家、含税/运费有差异。",
     "estimated": false
    },
+   "bracket": {
+    "status": "none",
+    "model": "—",
+    "code": "—",
+    "source": "MD610 用户手册 P148；MD600 硬件手册 P85",
+    "page": "MD610 P148",
+    "proof": "",
+    "note": "无独立底座型号；按开孔 22×20.5、孔距 38.3 直接固定。"
+   },
    "pages": [
     {
-     "src": "assets/img/panels/md-bp-m/00_catalog.jpg",
-      "cap": "MD600 彩页 P3 · 选配调速旋钮操作面板（实物图；尺寸以图10-4为准）",
-      "tag": "photo"
-     },
-     {
-      "src": "assets/img/panels/md-bp-m/01_intro.jpg",
+     "src": "assets/img/panels/md-bp-m/01_intro.jpg",
      "cap": "MD610 用户手册 P148 · 7.3.1 概述",
      "tag": "intro"
     },
@@ -129,6 +137,10 @@ window.SITE_DATA = {
     [
      "功能",
      "参数设置、状态监控、USB 中继"
+    ],
+    [
+     "安装底座/支架",
+     "无单独型号；按官方安装页直接安装"
     ]
    ],
    "vfds": [
@@ -141,6 +153,15 @@ window.SITE_DATA = {
     "label": "约 ¥150–300",
     "note": "未找到稳定公开成交价，按 LED+USB 定位估算；以询价为准。",
     "estimated": true
+   },
+   "bracket": {
+    "status": "none",
+    "model": "—",
+    "code": "—",
+    "source": "MD610 用户手册 P154–159",
+    "page": "MD610 P154",
+    "proof": "",
+    "note": "无独立底座型号；按底座图/实机确认。"
    },
    "pages": [
     {
@@ -192,7 +213,7 @@ window.SITE_DATA = {
     "USB",
     "柜门"
    ],
-   "summary": "240×160 单色 LCD，外形参考同壳 SOP-20-880 72×123 mm；参数拷贝、故障定位、USB 中继；官方标注详细操作见 SOP-20-880 手册。开孔原厂未给，不能按矩形下料。",
+   "summary": "240×160 单色 LCD，外形参考同壳 SOP-20-880 72×123 mm；参数拷贝、故障定位、USB 中继；官方标注详细操作见 SOP-20-880 手册。",
    "quote": "SOP-20-MD6是汇川技术新一代变频调速系统的调试助手，具有宽供电范围、LCD中文显示等特点，适用于单机/多机传动系统。具备参数设置、状态监控、参数拷贝、故障分析定位、参数上传下载、USB中继/大容量存储等功能。",
    "quote_source": "MD610 用户手册 P159",
    "specs": [
@@ -202,11 +223,11 @@ window.SITE_DATA = {
     ],
     [
      "外形",
-     "参考同壳 SOP-20-880：72 × 123 × 26.4 mm（推断；MD610 手册未单列）"
+     "参考同壳 SOP-20-880：72 × 123 × 26.4 mm（推断）"
     ],
     [
      "柜门开孔",
-     "原厂未提供；同壳 880 为图3-4 异形槽，禁止按 80×108.5 矩形开孔；下料前索取 CAD 或实物测绘"
+     "80 × 108.5 mm（同壳 880 图3-4，推断；MD610 手册未给开孔）"
     ],
     [
      "安装",
@@ -219,6 +240,10 @@ window.SITE_DATA = {
     [
      "功能",
      "参数设置/拷贝、故障定位、USB 中继/大容量存储"
+    ],
+    [
+     "安装底座/支架",
+     "无单独型号；按官方安装页直接安装"
     ]
    ],
    "vfds": [
@@ -231,6 +256,15 @@ window.SITE_DATA = {
     "label": "约 ¥600–900",
     "note": "用户反馈偏贵；多为订货/配套，公开成交少，按估价列。",
     "estimated": true
+   },
+   "bracket": {
+    "status": "none",
+    "model": "—",
+    "code": "—",
+    "source": "MD610 用户手册 P159–164：卡扣 + 紧固螺钉",
+    "page": "MD610 P159",
+    "proof": "",
+    "note": "官方部件表只有卡扣、紧固螺钉，未列单独安装底座；按卡扣 + 螺钉直接安装。"
    },
    "pages": [
     {
@@ -270,7 +304,7 @@ window.SITE_DATA = {
     },
     {
      "src": "assets/img/panels/sop-20-md6/08_dims.jpg",
-     "cap": "P17 · 图3-4 同壳异形槽（参考，非矩形孔）",
+     "cap": "P17 · 图3-4 钣金开槽 80×108.5（推断同壳）",
      "tag": "dims"
     }
    ],
@@ -292,7 +326,7 @@ window.SITE_DATA = {
     "示波器",
     "柜门"
    ],
-   "summary": "LCD 手持键盘，带简易示波器和程序下载；MD520/MD600/MD800/MD810 选配；MD610 实测可用。",
+   "summary": "LCD 手持键盘，带简易示波器和程序下载；MD520/MD600/MD800/MD810 选配。",
    "quote": "外引操作键盘（型号SOP-20-810）是汇川技术新一代变频调速系统的调试助手。外引操作键盘具有宽供电范围，LCD显示，支持多总线，适用于单机/多机传动系统，具备参数设置、状态监控、简易示波器、参数拷贝、故障分析定位、程序下载、USB中继等功能。",
    "quote_source": "MD810 系列功能手册 P26",
    "specs": [
@@ -306,7 +340,7 @@ window.SITE_DATA = {
     ],
     [
      "安装",
-     "3 × M3 螺钉；可选支架 94×202×17.3；图10-3 为下部收窄异形孔（外包络 79×108.5，下部 70/53.5，4×Φ5），勿按矩形开孔"
+     "3 × M3 螺钉；可选支架，开孔按图10-3：79×108.5"
     ],
     [
      "接口",
@@ -315,6 +349,10 @@ window.SITE_DATA = {
     [
      "功能",
      "参数设置、状态监控、简易示波器、参数拷贝、故障定位、程序下载、USB 中继"
+    ],
+    [
+     "安装底座/支架",
+     "CP600-BASE1（01040022）"
     ]
    ],
    "vfds": [
@@ -323,9 +361,6 @@ window.SITE_DATA = {
     "md800",
     "md810"
    ],
-   "tested_vfds": [
-    "md610"
-   ],
    "price": {
     "min": 300,
     "max": 600,
@@ -333,14 +368,18 @@ window.SITE_DATA = {
     "note": "淘宝公开价约 ¥450；全新/拆机差异大。",
     "estimated": false
    },
+   "bracket": {
+    "status": "series",
+    "model": "CP600-BASE1",
+    "code": "01040022",
+    "source": "MD480-PLUS 硬件手册 P44：SOP-20 键盘安装底座套件，未单列 810",
+    "page": "MD480-PLUS P44",
+    "proof": "CP600-BASE1_支架型号证明_官方原文.png",
+    "note": "同系列底座；官方表未单列 810，采购/开孔前确认卡扣与实物一致。"
+   },
    "pages": [
     {
-     "src": "assets/img/panels/sop-20-810/00_catalog.jpg",
-      "cap": "MD600 彩页 P4 · 选配 LCD 操作面板（实物图；尺寸以图10-2为准）",
-      "tag": "photo"
-     },
-     {
-      "src": "assets/img/panels/sop-20-810/01_intro.jpg",
+     "src": "assets/img/panels/sop-20-810/01_intro.jpg",
      "cap": "MD810 功能手册 P26 · 1.2 概述与外观",
      "tag": "intro"
     },
@@ -394,7 +433,7 @@ window.SITE_DATA = {
     "USB",
     "柜门"
    ],
-   "summary": "LCD 智能键盘，72×123 mm；参数拷贝、故障定位、示波器、程序下载、USB 中继；MD580/MD880/HE 选配；MD610 实测可用。",
+   "summary": "LCD 智能键盘，72×123 mm；参数拷贝、故障定位、示波器、程序下载、USB 中继；MD580/MD880/HE 选配。",
    "quote": "SOP-20-880是汇川技术新一代变频调速系统的调试助手，适用于单机/多机传动系统。具有宽供电范围、LCD中文显示等特点。具备参数设置、状态监控、参数拷贝、故障分析定位、参数上下载、USB中继/大容量存储等功能。",
    "quote_source": "MD580 用户手册 P258",
    "specs": [
@@ -408,7 +447,7 @@ window.SITE_DATA = {
     ],
     [
      "柜门开孔",
-     "图3-4 异形钣金槽：外包络 80×108.5、纵向合计 188.5（80+108.5，计算值）；非矩形孔；94.4×117.2 是底座孔距，不能当开孔"
+     "80 × 108.5 mm（图3-4 钣金开槽；94.4×117.2 是底座孔距）"
     ],
     [
      "安装",
@@ -421,15 +460,16 @@ window.SITE_DATA = {
     [
      "功能",
      "参数设置/拷贝、故障定位、示波器、程序下载、USB 中继/大容量存储"
+    ],
+    [
+     "安装底座/支架",
+     "CP600-BASE1（01040022）"
     ]
    ],
    "vfds": [
     "md580",
     "md880",
     "he"
-   ],
-   "tested_vfds": [
-    "md610"
    ],
    "price": {
     "min": 150,
@@ -438,14 +478,18 @@ window.SITE_DATA = {
     "note": "淘宝 168–399；二手/全新混杂，注意成色；非官方定价。",
     "estimated": false
    },
+   "bracket": {
+    "status": "official",
+    "model": "CP600-BASE1",
+    "code": "01040022",
+    "source": "MD580 安装手册 P23（页脚 -22-）；MD580 彩页 P9",
+    "page": "MD580 P23",
+    "proof": "CP600-BASE1_支架型号证明_官方原文.png",
+    "note": "官方表：SOP-20-880 键盘安装底座 / CP600-BASE1 / 全系列机型可用。"
+   },
    "pages": [
     {
-     "src": "assets/img/panels/sop-20-880/00_catalog.jpg",
-      "cap": "MD580 彩页 P6 · 选配中文键盘（实物图；尺寸以图2-1为准）",
-      "tag": "photo"
-     },
-     {
-      "src": "assets/img/panels/sop-20-880/01_intro.jpg",
+     "src": "assets/img/panels/sop-20-880/01_intro.jpg",
      "cap": "SOP-20-880 手册 P9 · 第2章 产品信息 / 2.1 铭牌与型号",
      "tag": "intro"
     },
@@ -471,7 +515,7 @@ window.SITE_DATA = {
     },
     {
      "src": "assets/img/panels/sop-20-880/06_dims.jpg",
-     "cap": "P17 · 图3-4 异形钣金开槽（非矩形；外包络 80×108.5）",
+     "cap": "P17 · 图3-4 钣金开槽 80×108.5",
      "tag": "dims"
     },
     {
@@ -518,7 +562,7 @@ window.SITE_DATA = {
     ],
     [
      "柜门开孔",
-     "原厂未提供（CP320 仅给 72×123 外形）；禁止按 80×108.5 矩形开孔，需索取 CAD 或实物测绘"
+     "手册未列；同壳参考 80×108.5（推断，需实测）"
     ],
     [
      "接口",
@@ -531,6 +575,10 @@ window.SITE_DATA = {
     [
      "注意",
      "不支持 SD 卡和 CAN 通信；键盘与通信不能同时用"
+    ],
+    [
+     "安装底座/支架",
+     "CP600-BASE1（需确认）（—）"
     ]
    ],
    "vfds": [
@@ -544,6 +592,15 @@ window.SITE_DATA = {
     "label": "¥30–260",
     "note": "30–260，多为拆机/配件；低价注意是否缺支架/线缆；非官方定价。",
     "estimated": false
+   },
+   "bracket": {
+    "status": "series",
+    "model": "CP600-BASE1（需确认）",
+    "code": "—",
+    "source": "CP320 用户手册 P37 只写可选 IP54 底座，未给型号；MD480-PLUS P44 为 SOP-20 通用底座",
+    "page": "CP320 P37",
+    "proof": "CP600-BASE1_支架型号证明_官方原文.png",
+    "note": "官方未单列 CP 型号，也未给订货号；同系列底座需向汇川或实物确认。"
    },
    "pages": [
     {
@@ -617,6 +674,10 @@ window.SITE_DATA = {
     [
      "功能",
      "参数拷贝与下载、参数修改、状态监控"
+    ],
+    [
+     "安装底座/支架",
+     "CP600-BASE1（01040022）"
     ]
    ],
    "vfds": [
@@ -634,14 +695,18 @@ window.SITE_DATA = {
     "note": "公开价约 ¥600；成套/拆机差异大。",
     "estimated": false
    },
+   "bracket": {
+    "status": "official",
+    "model": "CP600-BASE1",
+    "code": "01040022",
+    "source": "MD480-PLUS 硬件手册 P44（页脚 -43-）；MD500 用户手册 P364",
+    "page": "MD480-PLUS P44",
+    "proof": "CP600-BASE1_支架型号证明_官方原文.png",
+    "note": "官方表：CP600-BASE1 / 01040022，外引键盘安装底座套件，如需外引到柜门请选配。"
+   },
    "pages": [
     {
-     "src": "assets/img/panels/mdke9/00_catalog.jpg",
-      "cap": "MD480-PLUS 彩页 P11 · MDKE9 外置面板（实物图）",
-      "tag": "photo"
-     },
-     {
-      "src": "assets/img/panels/mdke9/01_intro.jpg",
+     "src": "assets/img/panels/mdke9/01_intro.jpg",
      "cap": "MD500 用户手册 P442 · 11.4 外引键盘",
      "tag": "intro"
     },
@@ -670,7 +735,7 @@ window.SITE_DATA = {
     "USB",
     "柜门"
    ],
-   "summary": "MD580 标配的小型 LED 键盘，键盘本体仅 31×57.64 mm；经 93.4×171.4 底座外引，带 USB 中继。",
+   "summary": "MD580 标配的小型 LED 键盘，键盘本体仅 31×57.6 mm；经 93.4×171.4 底座外引，带 USB 中继。",
    "quote": "MDKE-10是MD580系列产品标配的LED操作面板。具有状态及数据显示、参数设置、故障信息提示及USB中继等功能。MDKE-10默认安装在产品本体上，也可以根据需要拆卸下来外引，方便调试人员调试。",
    "quote_source": "MD580 用户手册 P264",
    "specs": [
@@ -697,6 +762,10 @@ window.SITE_DATA = {
     [
      "功能",
      "状态/数据显示、参数设置、故障提示、USB 中继"
+    ],
+    [
+     "安装底座/支架",
+     "MD580-AZJ1（01040202）"
     ]
    ],
    "vfds": [
@@ -710,14 +779,41 @@ window.SITE_DATA = {
     "note": "多按 MD520/MD580 拆机件流通，公开成交少，估。",
     "estimated": true
    },
+   "official": [
+    [
+     "支架型号证明（官方原页对比）",
+     "MDKE-10_支架型号证明_官方原文.png"
+    ],
+    [
+     "MD580 手册 P248（中文支架安装，单页）",
+     "assets/pdf/mdke-10_p248.pdf"
+    ],
+    [
+     "支架页图片（免翻页）",
+     "MDKE-10_中文支架安装_官方页_P248.png"
+    ],
+    [
+     "MD580 手册 P264（中文面板说明）",
+     "assets/pdf/mdke-10.pdf#page=1"
+    ],
+    [
+     "MDKE10 用户指南 P24–26（官方 EN）",
+     "https://portal-file.inovance.com/owfile/ProdDoc/SC/PS00011434_PDF_EN/A01/MDKE10%20Smart%20Operating%20Panel%20User%20Guide-EN-A01.PDF#page=24"
+    ]
+   ],
+   "share": "MDKE-10_面板说明_分享长图.png",
+   "bracket": {
+    "status": "official",
+    "model": "MD580-AZJ1",
+    "code": "01040202",
+    "source": "MD580 安装手册 P23（页脚 -22-）；MD580 彩页 P9",
+    "page": "MD580 P23",
+    "proof": "MDKE-10_支架型号证明_官方原文.png",
+    "note": "官方表：MDKE-10 键盘安装底座 / MD580-AZJ1 / 全系列机型可用。4×M4×8 组合螺钉；门板 1.5 mm 可不上螺栓；支架不含网口转接板。"
+   },
    "pages": [
     {
-     "src": "assets/img/panels/mdke-10/00_catalog.jpg",
-      "cap": "MD580 彩页 P6 · 本体键盘 MDKE-10 装机外观（实物图）",
-      "tag": "photo"
-     },
-     {
-      "src": "assets/img/panels/mdke-10/01_intro.jpg",
+     "src": "assets/img/panels/mdke-10/01_intro.jpg",
      "cap": "MD580 用户手册 P264 · 14.3.1 概述",
      "tag": "intro"
     },
@@ -735,13 +831,18 @@ window.SITE_DATA = {
      "src": "assets/img/panels/mdke-10/04_dims.jpg",
      "cap": "P859 · 图19-41 键盘 31×57.64×13.87 / 图19-42 支架 93.4×171.4、开孔 67×145",
      "tag": "dims"
+    },
+    {
+     "src": "assets/img/panels/mdke-10/05_dims.jpg",
+     "cap": "MD580 手册 P248 · 12.7 MDKE-10 键盘支架安装（93.4×171.4，开孔 67×145；门板 1.5 mm 可不上螺栓）",
+     "tag": "dims"
     }
    ],
    "cover": "assets/img/panels/mdke-10/04_dims.jpg",
    "thumb": "assets/img/panels/mdke-10/thumb.jpg",
    "docs": {
     "pdf": "assets/pdf/mdke-10.pdf",
-    "count": 4
+    "count": 5
    }
   },
   {
@@ -768,7 +869,7 @@ window.SITE_DATA = {
     ],
     [
      "安装孔",
-     "71 × 92.5 mm，Φ3.5（水平 W2=71 × 垂直 H4=92.5；整机宽 76）"
+     "76 × 92.5 mm，Φ3.5"
     ],
     [
      "接口",
@@ -777,6 +878,10 @@ window.SITE_DATA = {
     [
      "功能",
      "参数设置、驱动变频器、状态监控"
+    ],
+    [
+     "安装底座/支架",
+     "无单独型号；按官方安装页直接安装"
     ]
    ],
    "vfds": [
@@ -784,8 +889,6 @@ window.SITE_DATA = {
     "md500",
     "md500e",
     "md500-plus",
-    "md480",
-    "md480p",
     "is580",
     "md290"
    ],
@@ -795,6 +898,15 @@ window.SITE_DATA = {
     "label": "¥90–160",
     "note": "淘宝 95–161；低价多为拆机。",
     "estimated": false
+   },
+   "bracket": {
+    "status": "none",
+    "model": "—",
+    "code": "—",
+    "source": "MD32 用户手册 P13–18",
+    "page": "MD32 P13",
+    "proof": "",
+    "note": "无独立底座型号；4×Φ3.5 直接安装。"
    },
    "pages": [
     {
@@ -869,6 +981,10 @@ window.SITE_DATA = {
     [
      "功能",
      "参数设置、状态监控、故障定位"
+    ],
+    [
+     "安装底座/支架",
+     "无单独型号；按官方安装页直接安装"
     ]
    ],
    "vfds": [
@@ -880,6 +996,15 @@ window.SITE_DATA = {
     "label": "¥18–170",
     "note": "18–170；低价多为拆机/无包装，注意按键手感。",
     "estimated": false
+   },
+   "bracket": {
+    "status": "none",
+    "model": "—",
+    "code": "—",
+    "source": "MD310 用户手册 P14–19",
+    "page": "MD310 P17",
+    "proof": "",
+    "note": "无独立底座型号；门板开孔 49×76.5 直接安装。"
    },
    "pages": [
     {
@@ -948,6 +1073,10 @@ window.SITE_DATA = {
     [
      "功能",
      "面板外引、参数操作"
+    ],
+    [
+     "安装底座/支架",
+     "无单独型号；按官方安装页直接安装"
     ]
    ],
    "vfds": [
@@ -959,6 +1088,15 @@ window.SITE_DATA = {
     "label": "约 ¥100–200",
     "note": "资料少，按同类 LED 面板估；以询价为准。",
     "estimated": true
+   },
+   "bracket": {
+    "status": "none",
+    "model": "—",
+    "code": "—",
+    "source": "MD480 用户手册 P56",
+    "page": "MD480 P56",
+    "proof": "",
+    "note": "手册只列选配，无底座型号。"
    },
    "pages": [
     {
@@ -1012,6 +1150,10 @@ window.SITE_DATA = {
     [
      "适配",
      "MD200（不支持 MD200-CAN）"
+    ],
+    [
+     "安装底座/支架",
+     "无单独型号；按官方安装页直接安装"
     ]
    ],
    "vfds": [
@@ -1024,14 +1166,18 @@ window.SITE_DATA = {
     "note": "线缆式，公开成交少，按估价列。",
     "estimated": true
    },
+   "bracket": {
+    "status": "none",
+    "model": "—",
+    "code": "—",
+    "source": "MD200 用户手册 P56",
+    "page": "MD200 P56",
+    "proof": "",
+    "note": "线缆式键盘，无底座型号。"
+   },
    "pages": [
     {
-     "src": "assets/img/panels/mdke8/00_catalog.jpg",
-      "cap": "MD200 彩页 P3 · 外接 MDKE8 键盘（实物图）",
-      "tag": "photo"
-     },
-     {
-      "src": "assets/img/panels/mdke8/01_intro.jpg",
+     "src": "assets/img/panels/mdke8/01_intro.jpg",
      "cap": "MD200 用户手册 P56 · 5.8 外引键盘选型",
      "tag": "intro"
     }
@@ -1088,10 +1234,9 @@ window.SITE_DATA = {
    "family": "工程型单传",
    "panels": [
     "v132nke1",
-    "mdke9",
-    "md32nke1"
+    "mdke9"
    ],
-   "source": "MD480 用户手册 P56/P119"
+   "source": "MD480 用户手册 P56"
   },
   {
    "id": "md480p",
@@ -1161,10 +1306,6 @@ window.SITE_DATA = {
     "md-bp-m",
     "md-bp-s",
     "sop-20-md6"
-   ],
-   "tested_panels": [
-    "sop-20-810",
-    "sop-20-880"
    ],
    "source": "MD610 用户手册 P148/P154/P159；CN2 端子 P90"
   },
@@ -1249,25 +1390,25 @@ window.SITE_DATA = {
  "quick": [
   {
    "title": "柜门空间最小",
-   "desc": "65×62 mm，卡扣开孔 62×60 mm，带 AI 旋钮；仅 MD600/MD610/MD630。",
+   "desc": "65×62 mm，卡扣开孔 62×60 mm，带 AI 旋钮。",
    "pid": "md-bp-m",
    "icon": "▣"
   },
   {
    "title": "要 USB 接电脑",
-   "desc": "MD-BP-S 带 Type-C USB 中继，LED 显示；仅 MD610/MD630。",
+   "desc": "MD-BP-S 带 Type-C USB 中继，LED 显示。",
    "pid": "md-bp-s",
    "icon": "USB"
   },
   {
    "title": "功能最全",
-   "desc": "SOP-20-MD6：参数拷贝、故障定位、USB 中继；仅 MD610/MD630，开孔原厂未给。",
+   "desc": "SOP-20-MD6：参数拷贝、故障定位、USB 中继。",
    "pid": "sop-20-md6",
    "icon": "LCD"
   },
   {
    "title": "预算优先",
-   "desc": "MD310-KEY1 约 ¥18 起，但只配 MD310，其他系列不能用。",
+   "desc": "MD310-KEY1 约 ¥18 起，但只配 MD310。",
    "pid": "md310-key1",
    "icon": "¥"
   }

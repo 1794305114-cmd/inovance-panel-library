@@ -8,6 +8,19 @@
   // 中值只作比价锚点，区间始终保留
   const mid = p => Math.round((p.price.min + p.price.max) / 2);
   const rangeText = p => `¥${p.price.min}–${p.price.max}`;
+  const BRACKET_LABEL = { official: "官方型号", series: "系列通用 · 需确认", none: "无单独底座", unknown: "官方未列" };
+  function bracketBox(p) {
+    const b = p.bracket;
+    if (!b) return "";
+    const hasModel = b.model && b.model !== "—";
+    return `<div class="bracket-box ${esc(b.status)}">
+      <div class="bracket-head"><span class="bracket-badge">${esc(BRACKET_LABEL[b.status] || "安装附件")}</span><b>安装底座 / 支架</b></div>
+      <div class="bracket-model">${hasModel ? `${esc(b.model)} <span class="bracket-code">${esc(b.code || "")}</span>` : "无单独底座型号，按官方安装页直接安装"}</div>
+      <p>${esc(b.note || "")}</p>
+      <div class="bracket-src">${esc(b.source || "")}</div>
+      <div class="actions">${b.proof ? `<a class="btn primary" href="${b.proof}" target="_blank" rel="noopener">看型号证明</a>` : ""}<a class="btn" href="#/mounting">全部安装附件</a></div>
+    </div>`;
+  }
   // 只写手册明确列出的组合；手册未列的组合单独提示，不混进“支持”
   const PANEL_COMPAT_NOTE = {
     "md-bp-m": "MD600 / MD610 / MD630 手册明确列出；其他系列手册未列，接前请确认。",
@@ -87,15 +100,72 @@
           <h1>${esc(p.name)}</h1>
           <p class="lede">${esc(p.summary)}</p>
           <div class="price-box"><b>约 ¥${mid(p)}</b><span>区间 ${rangeText(p)} · ${p.price.estimated ? "估价，非官方定价" : "电商参考价"}</span></div>
+          <div class="official-box">
+            <div class="official-title">官方资料（用这个面板）</div>
+            <p class="note">P248 中文支架安装 · P264 中文面板说明 · P24–26 原厂英文</p>
+            <div class="actions">${(p.official||[]).map(o=>`<a class="btn${(o[0].includes("P248")||o[0].includes("证明"))?" primary":""}" href="${o[1]}" target="_blank" rel="noopener">${esc(o[0])}</a>`).join("")}<a class="btn" href="${p.docs.pdf}" target="_blank" rel="noopener">官方摘页 PDF · ${p.docs.count} 页</a>${p.share?`<a class="btn" href="${p.share}" target="_blank" rel="noopener">下载分享长图（可发微信）</a>`:""}</div>
+          </div>
+          ${bracketBox(p)}
           <div class="quote"><div class="quote-label">官方原文</div><p>“${esc(p.quote)}”</p><div class="src">${esc(p.quote_source)}</div></div>
           <div class="specs">${p.specs.map(r => `<div class="spec-row"><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join("")}</div>
-          <div class="actions"><a class="btn primary" href="${p.docs.pdf}" target="_blank" rel="noopener">打开官方摘页 PDF · ${p.docs.count} 页</a><a class="btn" href="#/vfd">按变频器反查</a></div>
+          <div class="actions"><a class="btn" href="#/vfd">按变频器反查</a></div>
         </div>
       </div>
       <section class="section"><h2>尺寸与安装</h2><p class="sub">图来自官方页；标“推断”的尺寸需实测，不能直接下料；点图可放大。</p>${gallery(dims, gid + "-dims")}</section>
       <section class="section"><h2>使用说明（官方页）</h2><p class="sub">不做二次总结，直接看厂家按键、菜单、接线说明。</p>${gallery(usage, gid + "-usage")}</section>
       <section class="section"><h2>适配变频器</h2><p class="sub">来自对应系列手册的“外引键盘/选配件”章节；标配/选配以该系列手册为准。</p><div class="vfd-chips">${compat}${tested}${missing}</div>${PANEL_COMPAT_NOTE[p.id] ? `<p class="note">${esc(PANEL_COMPAT_NOTE[p.id])}</p>` : ""}<p class="note">普通标签为手册明确写“适配/所有机型”；带“实测”标签的由用户实机验证，非手册声明。手册未列不等于不能接，下料或采购前建议向汇川确认。</p><p class="note">${esc(p.quote_source)}</p></section>
       <section class="section"><h2>价格参考</h2><div class="price-box"><b>约 ¥${mid(p)}</b><span>区间 ${rangeText(p)} · ${p.price.estimated ? "估价" : "电商公开价"}</span></div><p class="note">${esc(p.price.note)} 价格随成色、是否带线缆/支架、开票变化，只用于判断价差。</p></section>`;
+  }
+
+  function renderMounting() {
+    const rank = { official: 0, series: 1, none: 2, unknown: 3 };
+    const rows = D.panels.slice().sort((a, b) => (rank[a.bracket.status] - rank[b.bracket.status]) || a.name.localeCompare(b.name));
+    const n = s => rows.filter(p => p.bracket.status === s).length;
+    $("#app").innerHTML = `
+      <div class="crumb"><a href="#/">面板</a> / 安装附件</div>
+      <section class="hero-search">
+        <h1>安装附件 / 底座型号</h1>
+        <p>官方表写什么就写什么；没写型号的，直接标“无单独底座”，不猜型号。</p>
+      </section>
+      <div class="mount-stats">
+        <div><b>${n("official")}</b><span>官方明确型号</span></div>
+        <div><b>${n("series")}</b><span>系列通用 · 需确认</span></div>
+        <div><b>${n("none")}</b><span>无单独底座</span></div>
+        <div><b>${rows.length}</b><span>面板总数</span></div>
+      </div>
+      <p class="note mount-hint">手机上表格可左右滑动看完整列；点面板名进入详情。</p>
+      <div class="mount-table-wrap">
+        <table class="mount-table">
+          <thead><tr><th>面板</th><th>结论</th><th>底座 / 支架型号</th><th>订货号</th><th>官方依据</th><th>说明</th></tr></thead>
+          <tbody>${rows.map(p => {
+            const b = p.bracket;
+            const model = b.model && b.model !== "—" ? esc(b.model) : "—";
+            return `<tr>
+              <td><a href="#/panel/${p.id}"><b>${esc(p.name)}</b></a><div class="mini">${esc(p.family)}</div></td>
+              <td><span class="bracket-badge ${esc(b.status)}">${esc(BRACKET_LABEL[b.status] || "未列")}</span></td>
+              <td>${model}</td>
+              <td>${b.code && b.code !== "—" ? esc(b.code) : "—"}</td>
+              <td class="src-cell">${esc(b.source)}</td>
+              <td class="note-cell">${esc(b.note)}</td>
+            </tr>`;
+          }).join("")}</tbody>
+        </table>
+      </div>
+      <section class="section">
+        <h2>型号证明（官方原页）</h2>
+        <p class="sub">红框是官方表格里的对应行；点图放大，可以直接发给客户。</p>
+        <div class="proof-grid">
+          <a class="proof-card" href="MDKE-10_支架型号证明_官方原文.png" target="_blank" rel="noopener">
+            <img src="MDKE-10_支架型号证明_官方原文.png" alt="MDKE-10 支架型号证明" loading="lazy">
+            <div><b>MDKE-10 · MD580-AZJ1</b><span>订货号 01040202 · MD580 安装手册 P23 / 彩页 P9</span></div>
+          </a>
+          <a class="proof-card" href="CP600-BASE1_支架型号证明_官方原文.png" target="_blank" rel="noopener">
+            <img src="CP600-BASE1_支架型号证明_官方原文.png" alt="CP600-BASE1 支架型号证明" loading="lazy">
+            <div><b>CP600-BASE1 · SOP-20 / MDKE9</b><span>订货号 01040022 · MD580 P23 / MD500 P364 / MD480-PLUS P44</span></div>
+          </a>
+        </div>
+      </section>
+      <p class="note">“系列通用·需确认”表示官方表只写到 SOP-20 系列、没有单列该型号；能装不等于已认证，采购或开孔前让汇川确认。红框原页可直接核对，未做二次改写。</p>`;
   }
 
   function vfdCard(v) {
@@ -215,6 +285,7 @@
     if (view === "panel") renderPanel(parts[1]);
     else if (view === "vfd") renderVfd(parts[1]);
     else if (view === "prices") renderPrices();
+    else if (view === "mounting") renderMounting();
     else renderHome();
     $$(".tabbar a").forEach(a => a.classList.toggle("active", a.dataset.tab === (view === "home" ? "home" : view)));
     window.scrollTo(0, 0);
